@@ -1,0 +1,25 @@
+# Claude workspace (local only)
+.claude/
+
+# Build artifacts
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Generated data files (output from the tool — not part of the source)
+com_inventory*.json
+com_inventory*.csv
+com_inventory*.txt
+rpc_capture*.json
+rpc_capture*.csv
+rpc_method*.json
+captures/
+
+# Dev artifacts
+build_errors.txt
+rpc_payload_debug.jsonl
+
+# Native build intermediates (keep bin/x64/*.dll, ignore .obj)
+instrumentation/*.obj
